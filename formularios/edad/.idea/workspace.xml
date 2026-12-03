@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="437f1483-a319-4691-8cbb-c207bf0161bc" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <executable />
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="PHP File" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000506694642" />
+      <entry key="S5" value="1.0013911590332887" />
+      <entry key="S10" value="1.0585134793953903" />
+      <entry key="S30" value="2.1184694818554535" />
+      <entry key="S60" value="4.088046070990677" />
+      <entry key="M2" value="6.893781513933944" />
+      <entry key="M5" value="10.288723862345682" />
+      <entry key="M10" value="11.951065612693746" />
+      <entry key="M15" value="12.586433479159881" />
+      <entry key="M30" value="13.268118059836521" />
+      <entry key="H1" value="13.627528411710735" />
+      <entry key="H2" value="13.812098324759178" />
+      <entry key="H4" value="13.905628459058809" />
+      <entry key="D1" value="13.984212615767463" />
+      <entry key="W1" value="13.997743214780552" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.7913852249354495E-291" />
+      <entry key="MS500" value="7.08986225469915E-59" />
+      <entry key="S2" value="2.9017467900704828E-15" />
+      <entry key="S5" value="1.5341649718955213E-6" />
+      <entry key="S10" value="0.001298103848548781" />
+      <entry key="S30" value="0.19156114132916238" />
+      <entry key="S60" value="1.0396169826736337" />
+      <entry key="M2" value="2.8651000111182157" />
+      <entry key="M5" value="5.604995921563818" />
+      <entry key="M10" value="7.084189298338208" />
+      <entry key="M15" value="7.668216922425712" />
+      <entry key="M30" value="8.30511685570223" />
+      <entry key="H1" value="8.644971498615398" />
+      <entry key="H2" value="8.820544828548272" />
+      <entry key="H4" value="8.909781543144522" />
+      <entry key="D1" value="8.984894929631949" />
+      <entry key="W1" value="8.997840444959676" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8408964152537145" />
+      <entry key="MS500" value="0.9659363289248456" />
+      <entry key="S2" value="0.9913731377459554" />
+      <entry key="S5" value="0.9979272470947779" />
+      <entry key="S10" value="1.0577207777206252" />
+      <entry key="S30" value="2.2927199216268708" />
+      <entry key="S60" value="5.079575359142332" />
+      <entry key="M2" value="9.691116602536423" />
+      <entry key="M5" value="15.839731251549907" />
+      <entry key="M10" value="19.000905530205728" />
+      <entry key="M15" value="20.22980519625364" />
+      <entry key="M30" value="21.559748699423523" />
+      <entry key="H1" value="22.265472479600778" />
+      <entry key="H2" value="22.629055924450128" />
+      <entry key="H4" value="22.813597696763637" />
+      <entry key="D1" value="22.968802871577132" />
+      <entry key="W1" value="22.995540070319723" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php" />
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MKGVgg2blj2CosSaXSa2ygx53W" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "last_opened_file_path": "/var/www/html/servidor/formularios",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PS-263.7307.215" />
+        <option value="bundled-php-predefined-a98d8de5180a-ec844a175cc0-com.jetbrains.php.sharedIndexes-PS-263.7307.215" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="437f1483-a319-4691-8cbb-c207bf0161bc" name="Changes" comment="" />
+      <created>1795091871388</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795091871388</updated>
+      <workItem from="1795091872642" duration="487000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

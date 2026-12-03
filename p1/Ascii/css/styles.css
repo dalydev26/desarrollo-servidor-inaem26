@@ -1,0 +1,14 @@
+table {
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+th {
+    background-color: #e8f1fc;
+}
